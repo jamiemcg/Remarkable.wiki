@@ -1,4 +1,4 @@
-#FAQ
+# FAQ
 
 **Why doesn't "Night Mode" work?**
 
